@@ -1,0 +1,55 @@
+## Interface: 20506
+## Title: Waypoint
+## Notes: In-game leveling guides
+## Author: Waypoint Team
+## Version: 1.2.0
+## Category: Quests
+## Category-deDE: Quests
+## Category-esES: Misiones
+## Category-esMX: Misiones
+## Category-frFR: Quêtes
+## Category-itIT: Missioni
+## Category-koKR: 퀘스트
+## Category-ptBR: Missões
+## Category-ruRU: Задания
+## Category-zhCN: 任务
+## Category-zhTW: 任務
+## OptionalDeps: Questie, Waypoint_Themes
+## SavedVariables: RXPData, RXPDB, RXPSettings, RXPString
+## SavedVariablesPerCharacter: RXPCData, RXPCTrackingData, RXPCComms, RXPCSettings
+## X-Curse-Project-ID: 738921
+## X-Wago-ID: Wp7k3Xq2
+
+libs\embeds.xml
+locale\locales.xml
+UI\includes.xml
+
+Locale.lua
+Themes.lua
+Communications.lua
+Waypoint.lua
+GuideWindow.lua
+Help.lua
+SettingsPanel.lua
+
+
+HSBatching.lua
+QuestLog.lua
+ActiveItemFrame.lua
+LevelingTracker.lua
+Timers.lua
+Targeting.lua
+Tips.lua
+InventoryManager.lua
+
+
+map.lua
+functions.lua
+GuideLoader.lua
+VendorTreasures.lua
+
+
+Talents.lua
+Guides/Talents/tbc.xml
+
+ItemUpgrades.lua

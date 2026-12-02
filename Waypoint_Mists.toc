@@ -1,0 +1,74 @@
+## Interface: 50504
+## Title: Waypoint
+## Title-zhCN: 路标
+## Notes: In-game leveling guides
+## Author: Waypoint Team
+## Version: 1.2.0
+## Category: Quests
+## Category-deDE: Quests
+## Category-esES: Misiones
+## Category-esMX: Misiones
+## Category-frFR: Quêtes
+## Category-itIT: Missioni
+## Category-koKR: 퀘스트
+## Category-ptBR: Missões
+## Category-ruRU: Задания
+## Category-zhCN: 任务
+## Category-zhTW: 任務
+## OptionalDeps: Questie, Waypoint_Themes
+## SavedVariables: RXPData, RXPDB, RXPSettings, RXPString
+## SavedVariablesPerCharacter: RXPCData, RXPCTrackingData, RXPCComms, RXPCSettings
+## X-Curse-Project-ID: 738921
+## X-Wago-ID: Wp7k3Xq2
+
+libs\embeds_Mainline.xml [AllowLoadGameType standard,camelot]
+libs\embeds.xml [AllowLoadGameType vanilla,tbc,wrath,cata,mists]
+locale\locales.xml
+UI\includes.xml
+
+Locale.lua
+Themes.lua
+Communications.lua
+Waypoint.lua
+GuideWindow.lua
+Help.lua
+SettingsPanel.lua
+
+DB/forever.xml [AllowLoadGameType camelot]
+
+HSBatching.lua
+QuestLog.lua
+ActiveItemFrame.lua
+LevelingTracker.lua
+Timers.lua
+Targeting.lua
+Tips.lua
+InventoryManager.lua
+
+
+map.lua
+functions.lua
+GuideLoader.lua
+
+Guides/GuideList-forever.xml [AllowLoadGameType camelot]
+
+
+
+#lang/Guides-deDE/GuideList.xml [AllowLoadGameType wrath]
+
+#lang/Guides-esES/GuideList.xml [AllowLoadGameType wrath]
+
+#lang/Guides-frFR/GuideList.xml [AllowLoadGameType wrath]
+
+#lang/Guides-ptBR/GuideList.xml [AllowLoadGameType wrath]
+
+
+
+Talents.lua [AllowLoadGameType cata,vanilla,camelot,tbc]
+Guides/Talents/cata.xml [AllowLoadGameType cata]
+Guides/Talents/tbc.xml [AllowLoadGameType tbc]
+Guides/Talents/classic.xml [AllowLoadGameType vanilla,camelot]
+
+ItemUpgrades.lua [AllowLoadGameType tbc,vanilla,camelot,cata]
+
+VendorTreasures.lua [AllowLoadGameType vanilla,camelot,tbc,wrath]
